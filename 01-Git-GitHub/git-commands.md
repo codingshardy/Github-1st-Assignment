@@ -173,7 +173,6 @@ git tag
 ```bash
 git show v1.0.0
 ```
+```mermaid
 
----
-
-**Note:** Replace placeholders such as `<repository-url>`, `<branch-name>`, `<filename>` and `<feature-name>` with your actual values. A Git tag identifies a specific commit; a GitHub Release adds release notes and other release information to that tag.
+```
